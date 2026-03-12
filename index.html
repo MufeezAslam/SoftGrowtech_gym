@@ -1,0 +1,1131 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="IronForge Gym — Elite training facilities, world-class coaches, and membership plans that forge champions. Join us today." />
+  <meta name="keywords" content="gym, fitness, personal training, membership, weightlifting, cardio, nutrition" />
+  <meta property="og:title" content="IronForge Gym" />
+  <meta property="og:description" content="Elite training facilities for serious athletes and beginners alike." />
+  <meta property="og:type" content="website" />
+  <title>IronForge Gym — Forge Your Best Self</title>
+
+  <!-- Google Fonts: Bebas Neue (display), DM Sans (body), Space Mono (mono) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/styles.css" />
+
+  <!-- Favicon: inline SVG data URI -->
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%23ff4d00'/%3E%3Ctext x='6' y='24' font-size='20' font-family='sans-serif' font-weight='bold' fill='white'%3EIF%3C/text%3E%3C/svg%3E" />
+</head>
+
+<body>
+
+  <!-- ════════════════════════════════════════════════════════
+       HEADER / NAVIGATION
+       ════════════════════════════════════════════════════════ -->
+  <header id="header" role="banner">
+    <div class="header-inner">
+
+      <!-- Logo -->
+      <a href="#hero" class="logo" aria-label="IronForge Gym — home">
+        <div class="logo-icon" aria-hidden="true">⚡</div>
+        IRON<span>FORGE</span>
+      </a>
+
+      <!-- Desktop nav links -->
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#facilities">Facilities</a>
+        <a href="#services">Services</a>
+        <a href="#trainers">Trainers</a>
+        <a href="#membership">Plans</a>
+        <a href="#schedule">Schedule</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <!-- Controls: theme toggle + CTA + hamburger -->
+      <div class="nav-controls">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Switch to light mode" type="button"></button>
+        <a href="#membership" class="btn btn-primary" style="display:none;" id="nav-cta">Join Now</a>
+        <button class="hamburger" id="hamburger" aria-expanded="false" aria-controls="mobile-nav"
+                aria-label="Open navigation menu" type="button">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile nav overlay -->
+  <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation" aria-hidden="true">
+    <a href="#facilities">Facilities</a>
+    <a href="#services">Services</a>
+    <a href="#trainers">Trainers</a>
+    <a href="#membership">Plans</a>
+    <a href="#schedule">Schedule</a>
+    <a href="#contact">Contact</a>
+    <a href="#membership" class="btn btn-primary">Join Now</a>
+  </nav>
+
+  <main id="main-content">
+
+    <!-- ════════════════════════════════════════════════════════
+         HERO
+         ════════════════════════════════════════════════════════ -->
+    <section id="hero" aria-labelledby="hero-heading">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="hero-grid" aria-hidden="true"></div>
+
+      <div class="container">
+        <div class="hero-content">
+          <p class="hero-eyebrow" aria-hidden="true">Premium Fitness Club — Est. 2019</p>
+
+          <h1 class="hero-title" id="hero-heading">
+            FORGE<br />YOUR<br /><em>LIMITS.</em>
+          </h1>
+
+          <p class="hero-sub">
+            State-of-the-art equipment, world-class coaches, and a community
+            that pushes you beyond what you thought possible. No excuses — just results.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#membership" class="btn btn-primary">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                   stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
+              </svg>
+              Start Today
+            </a>
+            <a href="#facilities" class="btn btn-ghost">Explore Facilities</a>
+          </div>
+
+          <div class="hero-stats" role="list">
+            <div role="listitem">
+              <div class="hero-stat-value" data-count="1200" data-suffix="+">1200+</div>
+              <div class="hero-stat-label">Active Members</div>
+            </div>
+            <div role="listitem">
+              <div class="hero-stat-value" data-count="18" data-suffix="+">18+</div>
+              <div class="hero-stat-label">Weekly Classes</div>
+            </div>
+            <div role="listitem">
+              <div class="hero-stat-value" data-count="12" data-suffix="">12</div>
+              <div class="hero-stat-label">Expert Trainers</div>
+            </div>
+            <div role="listitem">
+              <div class="hero-stat-value" data-count="5" data-suffix="K sqft">5K sqft</div>
+              <div class="hero-stat-label">Training Space</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-scroll-cue" aria-hidden="true">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+             stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/>
+        </svg>
+        Scroll
+      </div>
+    </section>
+
+    <!-- ════════════════════════════════════════════════════════
+         FACILITIES
+         ════════════════════════════════════════════════════════ -->
+    <section id="facilities" aria-labelledby="facilities-heading">
+      <div class="container">
+        <div class="reveal">
+          <p class="section-tag">World-Class Spaces</p>
+          <h2 class="section-title" id="facilities-heading">OUR FACILITIES</h2>
+          <p class="section-sub">Everything you need under one roof to train, recover, and perform at your peak.</p>
+        </div>
+
+        <div class="facilities-grid reveal-group">
+
+          <!-- Cardio Zone -->
+          <article class="facility-card" aria-label="Cardio Zone">
+            <div class="facility-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                   stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+              </svg>
+            </div>
+            <div>
+              <h3 class="facility-name">Cardio Zone</h3>
+              <p class="facility-desc">60+ treadmills, ellipticals, rowers, and assault bikes. Real-time heart rate monitoring and integrated entertainment.</p>
+            </div>
+            <div style="font-family:var(--font-mono);font-size:0.7rem;color:var(--clr-text-faint);letter-spacing:0.1em">
+              60+ MACHINES · 24/7 ACCESS
+            </div>
+          </article>
+
+          <!-- Weightlifting -->
+          <article class="facility-card" aria-label="Weightlifting Area">
+            <div class="facility-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                   stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M6.5 6.5h11M6.5 17.5h11M2 12h20M4 9.5v5M8 7.5v9M16 7.5v9M20 9.5v5"/>
+              </svg>
+            </div>
+            <div>
+              <h3 class="facility-name">Free Weights</h3>
+              <p class="facility-desc">Olympic platforms, power racks, dumbbells up to 150lbs, cable stations, and a dedicated powerlifting area.</p>
+            </div>
+            <div style="font-family:var(--font-mono);font-size:0.7rem;color:var(--clr-text-faint);letter-spacing:0.1em">
+              12 PLATFORMS · COMPETITION-GRADE
+            </div>
+          </article>
+
+          <!-- Pool -->
+          <article class="facility-card" aria-label="Aquatics Pool">
+            <div class="facility-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                   stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M2 12h20M2 18c1.5-1 3-2 5-2s3.5 1 5 2 3.5 2 5 2"/>
+                <path d="M2 6c1.5 1 3 2 5 2s3.5-1 5-2 3.5-2 5-2"/>
+              </svg>
+            </div>
+            <div>
+              <h3 class="facility-name">Aquatics Pool</h3>
+              <p class="facility-desc">25-meter heated indoor pool with 6 lanes, underwater lighting, and dedicated lap-swim hours.</p>
+            </div>
+            <div style="font-family:var(--font-mono);font-size:0.7rem;color:var(--clr-text-faint);letter-spacing:0.1em">
+              25M · HEATED · 6 LANES
+            </div>
+          </article>
+
+          <!-- Sauna -->
+          <article class="facility-card" aria-label="Recovery Sauna">
+            <div class="facility-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                   stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2c0 4-4 6-4 10a4 4 0 0 0 8 0c0-4-4-6-4-10z"/>
+                <path d="M12 12c0 2-2 3-2 5a2 2 0 0 0 4 0c0-2-2-3-2-5z"/>
+              </svg>
+            </div>
+            <div>
+              <h3 class="facility-name">Recovery Sauna</h3>
+              <p class="facility-desc">Finnish dry sauna and infrared therapy rooms. Ice plunge pool and steam room for optimal muscle recovery.</p>
+            </div>
+            <div style="font-family:var(--font-mono);font-size:0.7rem;color:var(--clr-text-faint);letter-spacing:0.1em">
+              DRY + INFRARED · ICE PLUNGE
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ════════════════════════════════════════════════════════
+         SERVICES
+         ════════════════════════════════════════════════════════ -->
+    <section id="services" aria-labelledby="services-heading">
+      <div class="container">
+        <div class="reveal services-header">
+          <p class="section-tag">What We Offer</p>
+          <h2 class="section-title" id="services-heading">SERVICES</h2>
+          <p class="section-sub">Programs tailored to every goal — from beginner to elite athlete.</p>
+        </div>
+
+        <div class="services-grid reveal-group">
+
+          <article class="service-item">
+            <span class="service-num" aria-hidden="true">01</span>
+            <div class="service-body">
+              <h3>Personal Training</h3>
+              <p>One-on-one sessions with certified coaches. Custom programming, form coaching, and accountability to accelerate your progress. Packages from 4 to 20 sessions.</p>
+            </div>
+          </article>
+
+          <article class="service-item">
+            <span class="service-num" aria-hidden="true">02</span>
+            <div class="service-body">
+              <h3>Group Classes</h3>
+              <p>18+ weekly classes including HIIT, Spin, Boxing, Yoga, and Functional Strength. Community energy that makes every rep count. All fitness levels welcome.</p>
+            </div>
+          </article>
+
+          <article class="service-item">
+            <span class="service-num" aria-hidden="true">03</span>
+            <div class="service-body">
+              <h3>Nutrition Coaching</h3>
+              <p>Registered dietitian consultations, meal planning, and macro tracking. Fuel your performance with science-backed nutrition strategies built around your lifestyle.</p>
+            </div>
+          </article>
+
+          <article class="service-item">
+            <span class="service-num" aria-hidden="true">04</span>
+            <div class="service-body">
+              <h3>Virtual Training</h3>
+              <p>Live-streamed classes and on-demand workouts accessible anywhere. Train on your schedule with the same IronForge-quality programming from home or on the road.</p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ════════════════════════════════════════════════════════
+         TRAINERS
+         ════════════════════════════════════════════════════════ -->
+    <section id="trainers" aria-labelledby="trainers-heading">
+      <div class="container">
+        <div class="reveal">
+          <p class="section-tag">Meet The Team</p>
+          <h2 class="section-title" id="trainers-heading">EXPERT TRAINERS</h2>
+          <p class="section-sub">Certified, experienced, and obsessively dedicated to your success.</p>
+        </div>
+
+        <div class="trainers-grid reveal-group">
+
+          <!-- Trainer 1 -->
+          <article class="trainer-card" aria-label="Trainer: Inaam Gujjar">
+            <div class="trainer-img-wrap">
+              <!--
+                TODO: Replace with real trainer photo.
+                <img src="assets/img/trainer-marcus.jpg" alt="Marcus Webb — Strength & Conditioning coach"
+                     width="400" height="533" loading="lazy" />
+              -->
+              <!-- SVG placeholder portrait -->
+              <svg class="trainer-img-placeholder" viewBox="0 0 400 533"
+                   xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <rect width="400" height="533" fill="#1c1c1c"/>
+                <rect width="400" height="533" fill="url(#g1)"/>
+                <defs>
+                  <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#ff4d00" stop-opacity="0.08"/>
+                    <stop offset="100%" stop-color="#000" stop-opacity="0.6"/>
+                  </linearGradient>
+                </defs>
+                <!-- Abstract human silhouette -->
+                <circle cx="200" cy="145" r="62" fill="#333"/>
+                <ellipse cx="200" cy="380" rx="110" ry="140" fill="#2a2a2a"/>
+                <circle cx="200" cy="145" r="55" fill="#2a2a2a"/>
+                <!-- Face features hint -->
+                <circle cx="183" cy="138" r="6" fill="#444"/>
+                <circle cx="217" cy="138" r="6" fill="#444"/>
+                <path d="M185 165 Q200 175 215 165" stroke="#444" stroke-width="2" fill="none"/>
+              </svg>
+              <div class="trainer-overlay">
+                <h3 class="trainer-name">Inaam Gujjar</h3>
+                <p class="trainer-specialty">Strength & Conditioning</p>
+              </div>
+            </div>
+            <div class="trainer-footer">
+              <p class="trainer-bio">NSCA-CSCS · 8 yrs exp</p>
+              <div class="trainer-socials" aria-label="Inaam Webb social links">
+                <a href="#" aria-label="Marcus on Instagram" rel="noopener">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                       stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/>
+                    <circle cx="17.5" cy="6.5" r="1.5"/>
+                  </svg>
+                </a>
+                <a href="#" aria-label="Inaam on Twitter/X" rel="noopener">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                       stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53A4.48 4.48 0 0 0 22.43 2a9 9 0 0 1-2.88 1.1A4.52 4.52 0 0 0 16.11 2a4.5 4.5 0 0 0-4.5 4.5c0 .35.04.7.11 1.03A12.81 12.81 0 0 1 2.3 3.15 4.5 4.5 0 0 0 3.7 9.16a4.47 4.47 0 0 1-2.04-.56v.06a4.5 4.5 0 0 0 3.61 4.41 4.5 4.5 0 0 1-2.03.08 4.52 4.52 0 0 0 4.21 3.13A9.05 9.05 0 0 1 2 19.54 12.77 12.77 0 0 0 8.88 22c8.26 0 12.78-6.84 12.78-12.78 0-.19 0-.38-.01-.57A9.16 9.16 0 0 0 24 6.59a8.96 8.96 0 0 1-2.6.71 4.52 4.52 0 0 0 1.98-2.49z"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Trainer 2 -->
+          <article class="trainer-card" aria-label="Trainer: Mufeez Khan">
+            <div class="trainer-img-wrap">
+              <!--
+                TODO: Replace with real trainer photo.
+                <img src="assets/img/trainer-zara.jpg" alt="Zara Okafor — HIIT & Functional Fitness coach"
+                     width="400" height="533" loading="lazy" />
+              -->
+              <svg class="trainer-img-placeholder" viewBox="0 0 400 533"
+                   xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <rect width="400" height="533" fill="#181818"/>
+                <rect width="400" height="533" fill="url(#g2)"/>
+                <defs>
+                  <linearGradient id="g2" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#ff4d00" stop-opacity="0.12"/>
+                    <stop offset="100%" stop-color="#000" stop-opacity="0.7"/>
+                  </linearGradient>
+                </defs>
+                <circle cx="200" cy="145" r="62" fill="#2e2e2e"/>
+                <ellipse cx="200" cy="385" rx="100" ry="140" fill="#252525"/>
+                <circle cx="200" cy="145" r="55" fill="#252525"/>
+                <circle cx="183" cy="138" r="6" fill="#3a3a3a"/>
+                <circle cx="217" cy="138" r="6" fill="#3a3a3a"/>
+                <path d="M185 165 Q200 177 215 165" stroke="#3a3a3a" stroke-width="2" fill="none"/>
+              </svg>
+              <div class="trainer-overlay">
+                <h3 class="trainer-name">Mufeez Khan</h3>
+                <p class="trainer-specialty">HIIT & Functional Fitness</p>
+              </div>
+            </div>
+            <div class="trainer-footer">
+              <p class="trainer-bio">ACE-CPT · 6 yrs exp</p>
+              <div class="trainer-socials" aria-label="Mufeez Khan social links">
+                <a href="#" aria-label="Zara on Instagram" rel="noopener">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                       stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/>
+                    <circle cx="17.5" cy="6.5" r="1.5"/>
+                  </svg>
+                </a>
+                <a href="#" aria-label="Zara on TikTok" rel="noopener">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                       stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Trainer 3 -->
+          <article class="trainer-card" aria-label="Trainer: Dmitri Volkov">
+            <div class="trainer-img-wrap">
+              <!--
+                TODO: Replace with real trainer photo.
+                <img src="assets/img/trainer-dmitri.jpg" alt="Dmitri Volkov — Olympic Weightlifting coach"
+                     width="400" height="533" loading="lazy" />
+              -->
+              <svg class="trainer-img-placeholder" viewBox="0 0 400 533"
+                   xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <rect width="400" height="533" fill="#1a1a1a"/>
+                <rect width="400" height="533" fill="url(#g3)"/>
+                <defs>
+                  <linearGradient id="g3" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#ff4d00" stop-opacity="0.1"/>
+                    <stop offset="100%" stop-color="#000" stop-opacity="0.65"/>
+                  </linearGradient>
+                </defs>
+                <circle cx="200" cy="145" r="62" fill="#2c2c2c"/>
+                <ellipse cx="200" cy="382" rx="115" ry="145" fill="#232323"/>
+                <circle cx="200" cy="145" r="55" fill="#232323"/>
+                <circle cx="183" cy="138" r="6" fill="#383838"/>
+                <circle cx="217" cy="138" r="6" fill="#383838"/>
+                <path d="M185 165 Q200 176 215 165" stroke="#383838" stroke-width="2" fill="none"/>
+              </svg>
+              <div class="trainer-overlay">
+                <h3 class="trainer-name">DMITRI VOLKOV</h3>
+                <p class="trainer-specialty">Olympic Weightlifting</p>
+              </div>
+            </div>
+            <div class="trainer-footer">
+              <p class="trainer-bio">USAW-L2 · 11 yrs exp</p>
+              <div class="trainer-socials" aria-label="Dmitri Volkov social links">
+                <a href="#" aria-label="Dmitri on Instagram" rel="noopener">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                       stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/>
+                    <circle cx="17.5" cy="6.5" r="1.5"/>
+                  </svg>
+                </a>
+                <a href="#" aria-label="Dmitri on YouTube" rel="noopener">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                       stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 0 0 1.46 6.42 29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58 2.78 2.78 0 0 0 1.95 1.96C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/>
+                    <polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ════════════════════════════════════════════════════════
+         MEMBERSHIP PLANS
+         ════════════════════════════════════════════════════════ -->
+    <section id="membership" aria-labelledby="membership-heading">
+      <div class="container">
+        <div class="reveal plans-header">
+          <p class="section-tag">Pricing</p>
+          <h2 class="section-title" id="membership-heading">MEMBERSHIP PLANS</h2>
+          <p class="section-sub">No lock-in surprises. Pick the plan that fits your commitment — upgrade or cancel any time.</p>
+        </div>
+
+        <div class="plans-grid reveal-group">
+
+          <!-- Monthly Plan -->
+          <article class="plan-card" aria-label="Monthly Membership Plan">
+            <h3 class="plan-name">MONTHLY</h3>
+            <div class="plan-price">
+              <span class="plan-price-amount">$49</span>
+              <span class="plan-price-per">/ month</span>
+            </div>
+            <ul class="plan-features" aria-label="Monthly plan features">
+              <li class="plan-feature">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                     stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"/>
+                </svg>
+                Full gym access
+              </li>
+              <li class="plan-feature">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                     stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"/>
+                </svg>
+                Group classes (10/month)
+              </li>
+              <li class="plan-feature">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                     stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"/>
+                </svg>
+                Locker room & showers
+              </li>
+              <li class="plan-feature disabled" aria-label="Pool access — not included in Monthly">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                     stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+                </svg>
+                Pool & sauna access
+              </li>
+              <li class="plan-feature disabled" aria-label="Personal training — not included in Monthly">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                     stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+                </svg>
+                Personal training sessions
+              </li>
+            </ul>
+            <button class="btn btn-outline plan-cta" data-plan="monthly"
+                    data-default-label="Get Started" aria-pressed="false">
+              Get Started
+            </button>
+          </article>
+
+          <!-- Quarterly Plan — Featured -->
+          <article class="plan-card featured" aria-label="Quarterly Membership Plan — Most Popular">
+            <span class="plan-badge" aria-label="Most Popular plan">Most Popular</span>
+            <h3 class="plan-name">QUARTERLY</h3>
+            <div class="plan-price">
+              <span class="plan-price-amount">$39</span>
+              <span class="plan-price-per">/ month · billed quarterly</span>
+            </div>
+            <ul class="plan-features" aria-label="Quarterly plan features">
+              <li class="plan-feature">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                     stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"/>
+                </svg>
+                Everything in Monthly
+              </li>
+              <li class="plan-feature">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                     stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"/>
+                </svg>
+                Unlimited group classes
+              </li>
+              <li class="plan-feature">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                     stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"/>
+                </svg>
+                Pool & sauna access
+              </li>
+              <li class="plan-feature">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                     stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"/>
+                </svg>
+                1 PT session/month
+              </li>
+              <li class="plan-feature disabled" aria-label="Nutrition coaching — not included in Quarterly">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                     stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+                </svg>
+                Nutrition coaching
+              </li>
+            </ul>
+            <button class="btn btn-primary plan-cta" data-plan="quarterly"
+                    data-default-label="Get Started" aria-pressed="false">
+              Get Started
+            </button>
+          </article>
+
+          <!-- Yearly Plan -->
+          <article class="plan-card" aria-label="Yearly Membership Plan — Best Value">
+            <h3 class="plan-name">YEARLY</h3>
+            <div class="plan-price">
+              <span class="plan-price-amount">$29</span>
+              <span class="plan-price-per">/ month · billed annually</span>
+            </div>
+            <ul class="plan-features" aria-label="Yearly plan features">
+              <li class="plan-feature">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                     stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"/>
+                </svg>
+                Everything in Quarterly
+              </li>
+              <li class="plan-feature">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                     stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"/>
+                </svg>
+                4 PT sessions/month
+              </li>
+              <li class="plan-feature">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                     stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"/>
+                </svg>
+                Nutrition coaching included
+              </li>
+              <li class="plan-feature">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                     stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"/>
+                </svg>
+                Guest passes (4/month)
+              </li>
+              <li class="plan-feature">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                     stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"/>
+                </svg>
+                Priority class booking
+              </li>
+            </ul>
+            <button class="btn btn-outline plan-cta" data-plan="yearly"
+                    data-default-label="Get Started" aria-pressed="false">
+              Get Started
+            </button>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ════════════════════════════════════════════════════════
+         SCHEDULE
+         ════════════════════════════════════════════════════════ -->
+    <section id="schedule" aria-labelledby="schedule-heading">
+      <div class="container">
+        <div class="reveal">
+          <p class="section-tag">Weekly Program</p>
+          <h2 class="section-title" id="schedule-heading">CLASS SCHEDULE</h2>
+          <p class="section-sub">Pick your class, reserve your spot. New sessions added monthly.</p>
+        </div>
+
+        <!-- Day tabs -->
+        <div class="schedule-tabs reveal" role="tablist" aria-label="Select day">
+          <button class="schedule-tab active" role="tab" aria-selected="true"
+                  aria-controls="schedule-mon" data-day="mon">Mon</button>
+          <button class="schedule-tab" role="tab" aria-selected="false"
+                  aria-controls="schedule-tue" data-day="tue">Tue</button>
+          <button class="schedule-tab" role="tab" aria-selected="false"
+                  aria-controls="schedule-wed" data-day="wed">Wed</button>
+          <button class="schedule-tab" role="tab" aria-selected="false"
+                  aria-controls="schedule-thu" data-day="thu">Thu</button>
+          <button class="schedule-tab" role="tab" aria-selected="false"
+                  aria-controls="schedule-fri" data-day="fri">Fri</button>
+          <button class="schedule-tab" role="tab" aria-selected="false"
+                  aria-controls="schedule-sat" data-day="sat">Sat</button>
+        </div>
+
+        <!-- Monday -->
+        <div class="schedule-day active reveal" id="schedule-mon" role="tabpanel"
+             aria-label="Monday classes">
+          <div class="schedule-class">
+            <span class="schedule-time">06:00 AM</span>
+            <div><div class="schedule-class-name">Morning HIIT</div>
+                 <div class="schedule-class-trainer">Coach Zara Okafor</div></div>
+            <span class="schedule-spots spots-open">Open</span>
+          </div>
+          <div class="schedule-class">
+            <span class="schedule-time">09:00 AM</span>
+            <div><div class="schedule-class-name">Functional Strength</div>
+                 <div class="schedule-class-trainer">Coach Marcus Webb</div></div>
+            <span class="schedule-spots spots-limited">4 left</span>
+          </div>
+          <div class="schedule-class">
+            <span class="schedule-time">12:00 PM</span>
+            <div><div class="schedule-class-name">Lunch Spin</div>
+                 <div class="schedule-class-trainer">Coach Zara Okafor</div></div>
+            <span class="schedule-spots spots-open">Open</span>
+          </div>
+          <div class="schedule-class">
+            <span class="schedule-time">06:00 PM</span>
+            <div><div class="schedule-class-name">Olympic Lifting</div>
+                 <div class="schedule-class-trainer">Coach Dmitri Volkov</div></div>
+            <span class="schedule-spots spots-limited">2 left</span>
+          </div>
+          <div class="schedule-class">
+            <span class="schedule-time">07:30 PM</span>
+            <div><div class="schedule-class-name">Yoga & Mobility</div>
+                 <div class="schedule-class-trainer">Guest Instructor</div></div>
+            <span class="schedule-spots spots-open">Open</span>
+          </div>
+        </div>
+
+        <!-- Tuesday -->
+        <div class="schedule-day reveal" id="schedule-tue" role="tabpanel"
+             aria-label="Tuesday classes">
+          <div class="schedule-class">
+            <span class="schedule-time">06:00 AM</span>
+            <div><div class="schedule-class-name">Power Hour Boxing</div>
+                 <div class="schedule-class-trainer">Coach Zara Okafor</div></div>
+            <span class="schedule-spots spots-full">Full</span>
+          </div>
+          <div class="schedule-class">
+            <span class="schedule-time">10:00 AM</span>
+            <div><div class="schedule-class-name">Strength Foundations</div>
+                 <div class="schedule-class-trainer">Coach Marcus Webb</div></div>
+            <span class="schedule-spots spots-open">Open</span>
+          </div>
+          <div class="schedule-class">
+            <span class="schedule-time">05:30 PM</span>
+            <div><div class="schedule-class-name">Barbell Club</div>
+                 <div class="schedule-class-trainer">Coach Dmitri Volkov</div></div>
+            <span class="schedule-spots spots-limited">6 left</span>
+          </div>
+          <div class="schedule-class">
+            <span class="schedule-time">07:00 PM</span>
+            <div><div class="schedule-class-name">Stretch & Recovery</div>
+                 <div class="schedule-class-trainer">Guest Instructor</div></div>
+            <span class="schedule-spots spots-open">Open</span>
+          </div>
+        </div>
+
+        <!-- Wednesday -->
+        <div class="schedule-day reveal" id="schedule-wed" role="tabpanel"
+             aria-label="Wednesday classes">
+          <div class="schedule-class">
+            <span class="schedule-time">06:30 AM</span>
+            <div><div class="schedule-class-name">Cardio Blast</div>
+                 <div class="schedule-class-trainer">Coach Zara Okafor</div></div>
+            <span class="schedule-spots spots-open">Open</span>
+          </div>
+          <div class="schedule-class">
+            <span class="schedule-time">12:00 PM</span>
+            <div><div class="schedule-class-name">Kettlebell Circuit</div>
+                 <div class="schedule-class-trainer">Coach Marcus Webb</div></div>
+            <span class="schedule-spots spots-limited">3 left</span>
+          </div>
+          <div class="schedule-class">
+            <span class="schedule-time">06:00 PM</span>
+            <div><div class="schedule-class-name">Snatch Workshop</div>
+                 <div class="schedule-class-trainer">Coach Dmitri Volkov</div></div>
+            <span class="schedule-spots spots-full">Full</span>
+          </div>
+        </div>
+
+        <!-- Thursday -->
+        <div class="schedule-day reveal" id="schedule-thu" role="tabpanel"
+             aria-label="Thursday classes">
+          <div class="schedule-class">
+            <span class="schedule-time">06:00 AM</span>
+            <div><div class="schedule-class-name">Morning HIIT</div>
+                 <div class="schedule-class-trainer">Coach Zara Okafor</div></div>
+            <span class="schedule-spots spots-open">Open</span>
+          </div>
+          <div class="schedule-class">
+            <span class="schedule-time">09:30 AM</span>
+            <div><div class="schedule-class-name">Core & Conditioning</div>
+                 <div class="schedule-class-trainer">Coach Marcus Webb</div></div>
+            <span class="schedule-spots spots-open">Open</span>
+          </div>
+          <div class="schedule-class">
+            <span class="schedule-time">06:30 PM</span>
+            <div><div class="schedule-class-name">Powerlifting 101</div>
+                 <div class="schedule-class-trainer">Coach Dmitri Volkov</div></div>
+            <span class="schedule-spots spots-limited">5 left</span>
+          </div>
+        </div>
+
+        <!-- Friday -->
+        <div class="schedule-day reveal" id="schedule-fri" role="tabpanel"
+             aria-label="Friday classes">
+          <div class="schedule-class">
+            <span class="schedule-time">06:00 AM</span>
+            <div><div class="schedule-class-name">Friday Fire HIIT</div>
+                 <div class="schedule-class-trainer">Coach Zara Okafor</div></div>
+            <span class="schedule-spots spots-open">Open</span>
+          </div>
+          <div class="schedule-class">
+            <span class="schedule-time">12:00 PM</span>
+            <div><div class="schedule-class-name">Spin & Burn</div>
+                 <div class="schedule-class-trainer">Coach Zara Okafor</div></div>
+            <span class="schedule-spots spots-limited">4 left</span>
+          </div>
+          <div class="schedule-class">
+            <span class="schedule-time">05:00 PM</span>
+            <div><div class="schedule-class-name">Weekend Prep Lift</div>
+                 <div class="schedule-class-trainer">Coach Marcus Webb</div></div>
+            <span class="schedule-spots spots-open">Open</span>
+          </div>
+        </div>
+
+        <!-- Saturday -->
+        <div class="schedule-day reveal" id="schedule-sat" role="tabpanel"
+             aria-label="Saturday classes">
+          <div class="schedule-class">
+            <span class="schedule-time">08:00 AM</span>
+            <div><div class="schedule-class-name">Outdoor HIIT Bootcamp</div>
+                 <div class="schedule-class-trainer">Coach Zara Okafor</div></div>
+            <span class="schedule-spots spots-limited">8 left</span>
+          </div>
+          <div class="schedule-class">
+            <span class="schedule-time">10:00 AM</span>
+            <div><div class="schedule-class-name">Olympic Lifting Open</div>
+                 <div class="schedule-class-trainer">Coach Dmitri Volkov</div></div>
+            <span class="schedule-spots spots-open">Open</span>
+          </div>
+          <div class="schedule-class">
+            <span class="schedule-time">12:00 PM</span>
+            <div><div class="schedule-class-name">Recovery Yoga</div>
+                 <div class="schedule-class-trainer">Guest Instructor</div></div>
+            <span class="schedule-spots spots-open">Open</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ════════════════════════════════════════════════════════
+         TESTIMONIALS
+         ════════════════════════════════════════════════════════ -->
+    <section id="testimonials" aria-labelledby="testimonials-heading">
+      <div class="container">
+        <div class="reveal">
+          <p class="section-tag">Member Stories</p>
+          <h2 class="section-title" id="testimonials-heading">REAL RESULTS</h2>
+        </div>
+
+        <div class="testimonials-carousel reveal" aria-label="Member testimonials carousel">
+          <div class="testimonials-track" id="testimonials-track" tabindex="0"
+               aria-roledescription="carousel" aria-live="polite">
+
+            <!-- Testimonial 1 -->
+            <div class="testimonial-card" role="group" aria-roledescription="slide" aria-label="1 of 3">
+              <span class="testimonial-stars" aria-label="5 star rating">★★★★★</span>
+              <span class="testimonial-quote" aria-hidden="true">"</span>
+              <p class="testimonial-text">
+                I went from barely benching 135lbs to competing in my first powerlifting meet — all in 9 months.
+                The coaches here don't just count your reps, they rewire how you think about training.
+              </p>
+              <div class="testimonial-author">
+                <div class="testimonial-avatar" aria-hidden="true">
+                  <svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="48" height="48" fill="#2a2a2a"/>
+                    <circle cx="24" cy="18" r="10" fill="#444"/>
+                    <ellipse cx="24" cy="42" rx="18" ry="12" fill="#333"/>
+                  </svg>
+                </div>
+                <div>
+                  <p class="testimonial-name">Jordan K.</p>
+                  <p class="testimonial-role">Member since 2022 · Yearly Plan</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Testimonial 2 -->
+            <div class="testimonial-card" role="group" aria-roledescription="slide" aria-label="2 of 3">
+              <span class="testimonial-stars" aria-label="5 star rating">★★★★★</span>
+              <span class="testimonial-quote" aria-hidden="true">"</span>
+              <p class="testimonial-text">
+                Zara's HIIT classes are addictive. I've tried gyms all over the city and none of them
+                have this energy. The community here genuinely cheers for each other. It changed my life.
+              </p>
+              <div class="testimonial-author">
+                <div class="testimonial-avatar" aria-hidden="true">
+                  <svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="48" height="48" fill="#262626"/>
+                    <circle cx="24" cy="18" r="10" fill="#3a3a3a"/>
+                    <ellipse cx="24" cy="42" rx="18" ry="12" fill="#303030"/>
+                  </svg>
+                </div>
+                <div>
+                  <p class="testimonial-name">Priya M.</p>
+                  <p class="testimonial-role">Member since 2023 · Quarterly Plan</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Testimonial 3 -->
+            <div class="testimonial-card" role="group" aria-roledescription="slide" aria-label="3 of 3">
+              <span class="testimonial-stars" aria-label="5 star rating">★★★★★</span>
+              <span class="testimonial-quote" aria-hidden="true">"</span>
+              <p class="testimonial-text">
+                As a former athlete, I needed a gym that took my training seriously. IronForge delivered.
+                The Olympic platforms, Dmitri's programming, and the recovery suite are second to none.
+              </p>
+              <div class="testimonial-author">
+                <div class="testimonial-avatar" aria-hidden="true">
+                  <svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="48" height="48" fill="#222"/>
+                    <circle cx="24" cy="18" r="10" fill="#383838"/>
+                    <ellipse cx="24" cy="42" rx="18" ry="12" fill="#2c2c2c"/>
+                  </svg>
+                </div>
+                <div>
+                  <p class="testimonial-name">Tyler R.</p>
+                  <p class="testimonial-role">Member since 2021 · Yearly Plan</p>
+                </div>
+              </div>
+            </div>
+
+          </div><!-- /track -->
+
+          <!-- Controls -->
+          <div class="carousel-controls">
+            <button class="carousel-btn" id="carousel-prev" aria-label="Previous testimonial" type="button">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                   stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="15 18 9 12 15 6"/>
+              </svg>
+            </button>
+            <div class="carousel-dots" role="list" aria-label="Testimonial navigation dots">
+              <button class="carousel-dot active" role="listitem" aria-label="Go to testimonial 1" type="button"></button>
+              <button class="carousel-dot" role="listitem" aria-label="Go to testimonial 2" type="button"></button>
+              <button class="carousel-dot" role="listitem" aria-label="Go to testimonial 3" type="button"></button>
+            </div>
+            <button class="carousel-btn" id="carousel-next" aria-label="Next testimonial" type="button">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                   stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="9 18 15 12 9 6"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ════════════════════════════════════════════════════════
+         CONTACT
+         ════════════════════════════════════════════════════════ -->
+    <section id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="reveal">
+          <p class="section-tag">Get In Touch</p>
+          <h2 class="section-title" id="contact-heading">CONTACT US</h2>
+        </div>
+
+        <div class="contact-layout">
+
+          <!-- Contact info column -->
+          <div class="contact-info reveal">
+            <h3>Ready to start your journey?</h3>
+            <p>Whether you have questions about memberships, want to schedule a free tour, or need help picking the right plan — we're here to help.</p>
+
+            <div class="contact-details">
+              <div class="contact-detail">
+                <div class="contact-detail-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                       stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>
+                  </svg>
+                </div>
+                <div>
+                  <div class="contact-detail-label">Address</div>
+                  <div class="contact-detail-value">Mailsi punjab<br/>Punjab</div>
+                </div>
+              </div>
+              <div class="contact-detail">
+                <div class="contact-detail-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                       stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.38 2 2 0 0 1 3.59 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.96a16 16 0 0 0 6.08 6.08l1.02-1.02a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+                  </svg>
+                </div>
+                <div>
+                  <div class="contact-detail-label">Phone</div>
+                  <div class="contact-detail-value">
+                    <a href="tel:+17185550192" style="color:inherit">+923138171405</a>
+                  </div>
+                </div>
+              </div>
+              <div class="contact-detail">
+                <div class="contact-detail-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                       stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                    <polyline points="22,6 12,13 2,6"/>
+                  </svg>
+                </div>
+                <div>
+                  <div class="contact-detail-label">Email</div>
+                  <div class="contact-detail-value">
+                    <a href="/cdn-cgi/l/email-protection#7e161b1212113e170c111018110c191b50190713" style="color:inherit"><span class="__cf_email__" data-cfemail="a2cac7cececde2cbd0cdccc4cdd0c5c78cc5dbcf">[email&#160;protected]</span></a>
+                  </div>
+                </div>
+              </div>
+              <div class="contact-detail">
+                <div class="contact-detail-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                       stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>
+                  </svg>
+                </div>
+                <div>
+                  <div class="contact-detail-label">Hours</div>
+                  <div class="contact-detail-value">Mon–Fri: 5am–11pm<br/>Sat–Sun: 7am–9pm</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact form -->
+          <div class="reveal">
+            <form id="contact-form" class="contact-form" novalidate
+                  aria-label="Contact form">
+
+              <!-- Honeypot anti-spam (hidden from real users) -->
+              <div class="honey-field" aria-hidden="true">
+                <label for="field-honey">Leave this blank</label>
+                <input type="text" id="field-honey" name="website" tabindex="-1" autocomplete="off" />
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="field-name">Full Name <span aria-hidden="true">*</span></label>
+                <input class="form-input" type="text" id="field-name" name="name"
+                       placeholder="Mufeez Aslam" required autocomplete="name"
+                       aria-required="true" aria-describedby="field-name-error" />
+                <span class="form-error" id="field-name-error" role="alert" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="field-email">Email Address <span aria-hidden="true">*</span></label>
+                <input class="form-input" type="email" id="field-email" name="email"
+                       placeholder="mufeezkhan56@example.com" required autocomplete="email"
+                       aria-required="true" aria-describedby="field-email-error" />
+                <span class="form-error" id="field-email-error" role="alert" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="field-message">Message <span aria-hidden="true">*</span></label>
+                <textarea class="form-input" id="field-message" name="message"
+                          placeholder="Tell us about your fitness goals or ask a question…"
+                          rows="5" required
+                          aria-required="true" aria-describedby="field-message-error"></textarea>
+                <span class="form-error" id="field-message-error" role="alert" aria-live="polite"></span>
+              </div>
+
+              <div id="form-status" class="form-status" role="status" aria-live="polite"></div>
+
+              <button type="submit" class="btn btn-primary form-submit">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                     stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="22" y1="2" x2="11" y2="13"/>
+                  <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+                </svg>
+                Send Message
+              </button>
+
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ════════════════════════════════════════════════════════
+       FOOTER
+       ════════════════════════════════════════════════════════ -->
+  <footer id="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+
+        <!-- Brand col -->
+        <div class="footer-brand">
+          <a href="#hero" class="logo" aria-label="IronForge Gym home">
+            <div class="logo-icon" aria-hidden="true">⚡</div>
+            IRON<span>FORGE</span>
+          </a>
+          <p>The city's premier destination for serious training. Forge your best self — every single day.</p>
+          <div class="footer-social" aria-label="IronForge social media links">
+            <!-- Instagram -->
+            <a href="#" aria-label="IronForge on Instagram" rel="noopener noreferrer">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                   stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/>
+                <circle cx="17.5" cy="6.5" r="1.5"/>
+              </svg>
+            </a>
+            <!-- Twitter/X -->
+            <a href="#" aria-label="IronForge on Twitter/X" rel="noopener noreferrer">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                   stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53A4.48 4.48 0 0 0 22.43 2 9 9 0 0 1 19.55 3.1 4.52 4.52 0 0 0 16.11 2 4.5 4.5 0 0 0 11.61 6.5c0 .35.04.7.11 1.03A12.81 12.81 0 0 1 2.3 3.15 4.5 4.5 0 0 0 3.7 9.16a4.47 4.47 0 0 1-2.04-.56v.06a4.5 4.5 0 0 0 3.61 4.41 4.5 4.5 0 0 1-2.03.08 4.52 4.52 0 0 0 4.21 3.13A9.05 9.05 0 0 1 2 19.54 12.77 12.77 0 0 0 8.88 22c8.26 0 12.78-6.84 12.78-12.78 0-.19 0-.38-.01-.57A9.16 9.16 0 0 0 24 6.59a8.96 8.96 0 0 1-2.6.71z"/>
+              </svg>
+            </a>
+            <!-- YouTube -->
+            <a href="#" aria-label="IronForge on YouTube" rel="noopener noreferrer">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                   stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 0 0 1.46 6.42 29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58 2.78 2.78 0 0 0 1.95 1.96C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/>
+                <polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"/>
+              </svg>
+            </a>
+            <!-- TikTok -->
+            <a href="#" aria-label="IronForge on TikTok" rel="noopener noreferrer">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                   stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Quick links -->
+        <nav class="footer-col" aria-label="Explore">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="#facilities">Facilities</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#trainers">Trainers</a></li>
+            <li><a href="#membership">Membership</a></li>
+            <li><a href="#schedule">Schedule</a></li>
+          </ul>
+        </nav>
+
+        <!-- Support links -->
+        <nav class="footer-col" aria-label="Support">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="#contact">Contact Us</a></li>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Careers</a></li>
+          </ul>
+        </nav>
+
+        <!-- Address -->
+        <div class="footer-col">
+          <h4>Visit Us</h4>
+          <address style="font-style:normal; color:var(--clr-text-muted); font-size:0.9rem; line-height:1.8;">
+            Mailsi punjab<br/>
+            Punjab<br/><br/>
+            <a href="tel:+17185550192" style="color:inherit">+923138171405</a><br/>
+            <a href="/cdn-cgi/l/email-protection#573f323b3b38173e253839313825303279302e3a" style="color:inherit"><span class="__cf_email__" data-cfemail="5139343d3d3e1138233e3f373e2336347f36283c">[email&#160;protected]</span></a>
+          </address>
+        </div>
+
+      </div>
+
+      <!-- Bottom bar -->
+      <div class="footer-bottom">
+        <p>&copy; <span id="footer-year"></span> IronForge Gym. All rights reserved.</p>
+        <p>Built with ⚡ for athletes by athletes.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="assets/js/main.js"></script>
+  <script>
+    // Footer year
